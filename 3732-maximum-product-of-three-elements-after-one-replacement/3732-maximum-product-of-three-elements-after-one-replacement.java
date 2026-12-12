@@ -12,6 +12,6 @@ class Solution {
 
         long product = (long) one * two * 100_000;
 
-        return product < 0 ? -1 * product : product;
+        return Math.abs(product);
     }
 }
