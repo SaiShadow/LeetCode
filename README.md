@@ -274,6 +274,7 @@ My answers to LeetCode problems.
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/SaiShadow/LeetCode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/SaiShadow/LeetCode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/SaiShadow/LeetCode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SaiShadow/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -461,4 +462,8 @@ My answers to LeetCode problems.
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SaiShadow/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SaiShadow/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
