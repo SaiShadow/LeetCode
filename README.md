@@ -103,6 +103,7 @@ My answers to LeetCode problems.
 | [0049-group-anagrams](https://github.com/SaiShadow/LeetCode/tree/master/0049-group-anagrams) |
 | [0229-majority-element-ii](https://github.com/SaiShadow/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/SaiShadow/LeetCode/tree/master/0242-valid-anagram) |
+| [0295-find-median-from-data-stream](https://github.com/SaiShadow/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/SaiShadow/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SaiShadow/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SaiShadow/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -121,6 +122,7 @@ My answers to LeetCode problems.
 | [0011-container-with-most-water](https://github.com/SaiShadow/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/SaiShadow/LeetCode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/SaiShadow/LeetCode/tree/master/0125-valid-palindrome) |
+| [0295-find-median-from-data-stream](https://github.com/SaiShadow/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/SaiShadow/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0874-backspace-string-compare](https://github.com/SaiShadow/LeetCode/tree/master/0874-backspace-string-compare) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiShadow/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -325,6 +327,7 @@ My answers to LeetCode problems.
 ## Design
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/SaiShadow/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0817-design-hashmap](https://github.com/SaiShadow/LeetCode/tree/master/0817-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SaiShadow/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Hash Function
@@ -334,6 +337,7 @@ My answers to LeetCode problems.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/SaiShadow/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/SaiShadow/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SaiShadow/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/SaiShadow/LeetCode/tree/master/1882-process-tasks-using-servers) |
@@ -453,6 +457,7 @@ My answers to LeetCode problems.
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/SaiShadow/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SaiShadow/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Number Theory
 |  |
