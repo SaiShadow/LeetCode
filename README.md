@@ -73,6 +73,7 @@ My answers to LeetCode problems.
 | [3842-toggle-light-bulbs](https://github.com/SaiShadow/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SaiShadow/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/SaiShadow/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SaiShadow/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -377,6 +378,7 @@ My answers to LeetCode problems.
 | [2256-minimum-average-difference](https://github.com/SaiShadow/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/SaiShadow/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3616-make-array-elements-equal-to-zero](https://github.com/SaiShadow/LeetCode/tree/master/3616-make-array-elements-equal-to-zero) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SaiShadow/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Monotonic Stack
 |  |
 | ------- |
