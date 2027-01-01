@@ -210,6 +210,7 @@ My answers to LeetCode problems.
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SaiShadow/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/SaiShadow/LeetCode/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SaiShadow/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SaiShadow/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Dynamic Programming
@@ -488,4 +489,8 @@ My answers to LeetCode problems.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/SaiShadow/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SaiShadow/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
